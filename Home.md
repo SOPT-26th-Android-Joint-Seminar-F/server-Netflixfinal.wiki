@@ -1,3 +1,3 @@
 ## NETFLIX API
 
- *[[GET] /poster/main ]()
+ *[[GET] /poster/main ](https://github.com/SOPT-26th-Android-Joint-Seminar-F/server-Netflixfinal/wiki/%5BGET%5D--poster-main)
