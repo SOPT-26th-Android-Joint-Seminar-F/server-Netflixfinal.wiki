@@ -2,7 +2,7 @@
 
  *[[GET] /poster/main ](https://github.com/SOPT-26th-Android-Joint-Seminar-F/server-Netflixfinal/wiki/%5BGET%5D--poster-main)
 
- *[[GET] /poster/current ]()
+ *[[GET] /poster/current ](https://github.com/SOPT-26th-Android-Joint-Seminar-F/server-Netflixfinal/wiki/%5BGET%5D--poster-current)
 
  *[[GET] /poster/scrab]()
 
