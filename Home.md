@@ -9,3 +9,6 @@
  *[[GET] /poster/taste](https://github.com/SOPT-26th-Android-Joint-Seminar-F/server-Netflixfinal/wiki/%5BGET%5D--poster-taste)
 
  *[[GET] /poster/playlist](https://github.com/SOPT-26th-Android-Joint-Seminar-F/server-Netflixfinal/wiki/%5BGET%5D--poster-playlist)
+
+ *[[GET] /poster/detail](https://github.com/SOPT-26th-Android-Joint-Seminar-F/server-Netflixfinal/wiki/%5BGET%5D--poster-detail)
+
