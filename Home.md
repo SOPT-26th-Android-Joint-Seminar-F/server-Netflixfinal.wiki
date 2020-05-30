@@ -1,1 +1,3 @@
-Welcome to the server-Netflixfinal wiki!
+## NETFLIX API
+
+ *[[GET] /poster/main ]()
