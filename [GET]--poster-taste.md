@@ -29,17 +29,13 @@
 ```json
 {
     "status": 200,
-    "message": "success",
-     "data": { 
-         "poster_arr": [
-           {
-               "poster_image": "https://github.com/SOPT-26th-Android-Joint-Seminar-F/JointSeminar/blob/master/app/src/main/res/drawable-hdpi/mainview_img_camelliaflower.png"
-            },
-           {
-               "poster_image": "https://github.com/SOPT-26th-Android-Joint-Seminar-F/JointSeminar/blob/master/app/src/main/res/drawable-hdpi/mainview_img_extracurricular.png"
-           }
-         ]
-
+    "success": true,
+    "message": "내 취향과 비슷한 포스트 불러오기 성공",
+    "data": [
+        {
+            "poster_image": "https://github.com/SOPT-26th-Android-Joint-Seminar-F/JointSeminar/blob/master/app/src/main/res/drawable-hdpi/mainview_img_poster.png\n"
+        }
+    ]
 }
 ```
 
