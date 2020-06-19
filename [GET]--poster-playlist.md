@@ -20,7 +20,7 @@
 | 변수명 | 설명                                        | 타입      |
 | ------ | ------------------------------------------- | --------- |
 | user_name    | 유저 이름 |String|
-| folder_name | 폴더 이름|String|
+| folderName | 폴더 이름|String|
 | count | 플레이리스트 개수 |INT|
 | date | 날짜|String|
 
