@@ -17,14 +17,13 @@
 ## Request Body
 | 변수명 | 설명                                        | 타입      |
 | ------ | ------------------------------------------- | --------- |
-| detail_image    |시청중인 콘텐츠 포스터|String|
-| detail_keyword1    | 시청 중인 콘텐츠 키워드1|String|
-| detail_keyword2    | 시청 중인 콘텐츠 키워드2|String|
-| detail_keyword3    | 시청 중인 콘텐츠 키워드3|String|
-| detail_keyword4    | 시청 중인 콘텐츠 키워드4|String|
-| detail_season    | 시청 중인 콘텐츠 시즌|String|
-| detail_contents_per    | 시청 중인 콘텐츠 시청률|int|
-| date    | 최근 시청날짜 |String|
+| poster_image    |시청중인 콘텐츠 포스터|String|
+| keyword1    | 시청 중인 콘텐츠 키워드1|String|
+| keyword2    | 시청 중인 콘텐츠 키워드2|String|
+| keyword3    | 시청 중인 콘텐츠 키워드3|String|
+| keyword4    | 시청 중인 콘텐츠 키워드4|String|
+| season    | 시청 중인 콘텐츠 시즌|String|
+| per    | 시청 중인 콘텐츠 시청률|int|
 
 
 #### ㅤ
