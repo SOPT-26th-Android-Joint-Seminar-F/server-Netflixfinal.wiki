@@ -34,33 +34,19 @@
 ```json
 {
     "status": 200,
-    "message": "success",
-     "data": { 
-         "detail_contents": [
-           {
-               "detail_image" : "https://github.com/SOPT-26th-Android-Joint-Seminar-F/JointSeminar/blob/master/app/src/main/res/drawable-hdpi/contentsview_img_heartsignal.png
-"
-            },
-           {
-               "detail_keyword1": "예능"
-           },
-           {
-               "detail_keyword2": "예능"
-           },
-           {
-               "detail_keyword3": "예능"
-           },
-           {
-               "detail_keyword4": "예능"
-           },
-           {
-               "detail_season": "시즌1:10회"
-           },
-           {
-                "detail_contents_per": "80"
-            }
-         ]
-
+    "success": true,
+    "message": "상세정보 불러오기 성공",
+    "data": [
+        {
+            "poster_image": "https://github.com/SOPT-26th-Android-Joint-Seminar-F/JointSeminar/blob/master/app/src/main/res/drawable-hdpi/mainview_img_poster.png\n",
+            "keyword1": "긴장감 넘치는",
+            "keyword2": "흥미진진",
+            "keyword3": "스릴러",
+            "keyword4": "멀티캐스팅",
+            "season": "시즌1: 8화",
+            "per": 50
+        }
+    ]
 }
 ```
 
