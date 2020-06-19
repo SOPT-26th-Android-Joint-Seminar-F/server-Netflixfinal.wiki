@@ -16,7 +16,6 @@
 | keyword3    | 키워드3 |String|
 | keyword4    | 키워드4 |String|
 
- # 아직 수정 중!!!!!!!!!!!잠시만요!!!!!!!!
 #### ㅤ
 ## Response
 
@@ -24,24 +23,17 @@
 ```json
 {
     "status": 200,
-    "message": "success",
-     "data": { 
-         "poster_image" : "https://github.com/SOPT-26th-Android-Joint-Seminar-F/JointSeminar/blob/master/app/src/main/res/drawable-hdpi/mainview_img_poster.png",
-         "keyword_arr": [
-           {
-               "keyword1": "스릴러"
-            },
-           {
-               "keyword2": "스릴러"
-           },
-           {
-                "keyword3": "스릴러"
-            },
-            {
-                "keyword4": "스릴러"
-             } 
-         ]
-
+    "success": true,
+    "message": "메인 포스트 불러오기 성공",
+    "data" : [
+        {
+             "poster_image" : "https://github.com/SOPT-26th-Android-Joint-Seminar-F/JointSeminar/blob/master/app/src/main/res/drawable-hdpi/mainview_img_poster.png\n",
+             "keyword1": "긴장감 넘치는",
+             "keyword2": "흥미진진",
+             "keyword3": "스릴러",
+             "keyword4": "멀티캐스팅"
+         }
+    ]
 }
 ```
 
