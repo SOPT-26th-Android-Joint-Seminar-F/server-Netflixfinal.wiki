@@ -32,22 +32,15 @@
 ```json
 {
     "status": 200,
-    "message": "success",
-     "data": { 
-         "user_name" : "김땡땡",
-         "folder_arr": [
-           {
-               "folder_name": "차에서",
-               "count" : 3,
-               "date" : "2020.05.30"
-            },
-           {
-               "folder_name": "집에서",
-               "count" : 5,
-               "date" : "2020.05.31"
-           }
-         ]
-
+    "success": true,
+    "message": "플레이리스트 불러오기 성공",
+    "data": [
+        {
+            "folderName": "차에서",
+            "count": 12,
+            "date": "2020.05.30"
+        }
+    ]
 }
 ```
 
