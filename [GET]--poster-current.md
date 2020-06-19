@@ -31,21 +31,15 @@
 ```json
 {
     "status": 200,
-    "message": "success",
-     "data": { 
-         "user_name" : "park",
-         "current_contents": [
-           {
-               "current_image" : "https://github.com/SOPT-26th-Android-Joint-Seminar-F/JointSeminar/blob/master/app/src/main/res/drawable-hdpi/mainview_img_poster.png"
-            },
-           {
-               "current_season": "시즌1:10회"
-           },
-           {
-                "current_contents_per": "80"
-            }
-         ]
-
+    "success": true,
+    "message": "시청중인 포스트 불러오기 성공",
+    "data": [
+        {
+            "current_image": "https://github.com/SOPT-26th-Android-Joint-Seminar-F/JointSeminar/blob/master/app/src/main/res/drawable-hdpi/mainview_img_extracurricular.png\n",
+            "current_season": "시즌 1: 8회",
+            "current_contents_per": 80
+        }
+    ]
 }
 ```
 
