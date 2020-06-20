@@ -1,5 +1,6 @@
 ## NETFLIX API
-
+## **base url: 3.34.20.225:3000
+- - -
  *[[GET] /poster/main ](https://github.com/SOPT-26th-Android-Joint-Seminar-F/server-Netflixfinal/wiki/%5BGET%5D--poster-main)
 
  *[[GET] /poster/current ](https://github.com/SOPT-26th-Android-Joint-Seminar-F/server-Netflixfinal/wiki/%5BGET%5D--poster-current)
